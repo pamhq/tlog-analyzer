@@ -1,8 +1,5 @@
 # PX4/ArduPilot TLOG Analyzer
 
-Refactored from your original single-file script into two files, plus a GUI
-plot picker so you never have to comment/uncomment function calls again.
-
 ## Files
 
 - **`tlog_core.py`** — all the actual logic: parsing the `.tlog`, converting
@@ -75,7 +72,7 @@ same layout as before (`tlog_analysis/drone_<id>/...`).
 
 ## Headless / scripted use
 
-`tlog_core.py` still works standalone with no GUI, e.g. for CI or batch
+`tlog_core.py` works standalone with no GUI, e.g. for CI or batch
 processing:
 
 ```bash
